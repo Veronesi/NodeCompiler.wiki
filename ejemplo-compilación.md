@@ -1,4 +1,4 @@
-# Codigo fuente de ejemplo
+## Codigo fuente de ejemplo
 
 ```js
 B = [2, 4];
